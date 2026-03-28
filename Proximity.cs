@@ -352,10 +352,11 @@ namespace ProximityAlert
                 if (lines > 0)
                 {
                     var widthMultiplier = 1 + height / 100;
+                    var backgroundTint = new Color(255, 255, 255, 180);
 
                     var box = new RectangleF(origin.X - 2, origin.Y - margin - lines * height,
                         (192 + 4) * widthMultiplier, margin + lines * height + 4);
-                    Graphics.DrawImage("back.png", box, Color.White);
+                    Graphics.DrawImage("back.png", box, backgroundTint);
                     Graphics.DrawLine(new SharpDX.Vector2(origin.X - 15, origin.Y - margin - lines * height),
                         new SharpDX.Vector2(origin.X + (192 + 4) * widthMultiplier,
                             origin.Y - margin - lines * height), 1, Color.White);
